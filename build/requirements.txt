@@ -1,0 +1,6 @@
+scipy>=1.10.0  # For loading .mat files (scipy.io.loadmat)
+pandas>=1.5.0  # For working with dataframes
+numpy>=1.24.0  # For numerical operations (often used with .mat data)
+pyarrow>=11.0.0  # For efficient data handling and storage
+duckdb>=0.8.0  # For database operations and data manipulation
+Faker>=18.9.0  # For synthetic data generation
